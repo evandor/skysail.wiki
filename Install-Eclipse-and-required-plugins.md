@@ -14,3 +14,6 @@ projectlombok:
 download latest jar from https://projectlombok.org/download.html, run it and select your eclipse installation
 
 optional: install scala IDE 4.2 from marketplace
+
+optional: grep console, moreunit 3.1.1, sonarlint 2.1.1 
+
